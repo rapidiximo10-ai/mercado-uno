@@ -87,3 +87,4 @@ categoryFilter.addEventListener("change", () => {
 });
 sortFilter.addEventListener("change", renderProducts);
 renderProducts();
+
