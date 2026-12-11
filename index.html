@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo de productos: tecnología, ropa, hogar, vehículos y mucho más. Consulta disponibilidad por WhatsApp.">
+  <meta name="theme-color" content="#101827">
+  <title>Mercado Uno | Catálogo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span id="storeName">MERCADO UNO</span></a>
+    <nav><a href="#catalogo">Catálogo</a><a href="#contacto">Contacto</a></nav>
+    <a class="header-wa" id="headerWhatsApp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">UN SOLO LUGAR, MUCHAS POSIBILIDADES</p>
+        <h1>Encuentra eso que<br><span>estás buscando.</span></h1>
+        <p class="hero-text">Explora nuestro catálogo de productos nuevos y seleccionados. Tecnología, moda, hogar, vehículos y mucho más.</p>
+        <a class="primary-btn" href="#catalogo">Explorar productos <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-tile tile-a">⌚</div><div class="hero-tile tile-b">👟</div>
+        <div class="hero-tile tile-c">🛋️</div><div class="hero-tile tile-d">⚙️</div>
+        <div class="hero-center">MUCHO<br><b>MÁS</b></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><b>Catálogo variado</b><span>Productos de distintas categorías</span></div>
+      <div><b>Atención directa</b><span>Resolvemos tus consultas</span></div>
+      <div><b>Compra sencilla</b><span>Contáctanos para coordinar</span></div>
+    </section>
+
+    <section class="catalog-section" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow">NUESTRO CATÁLOGO</p><h2>Productos disponibles</h2></div>
+        <span class="product-count" id="productCount"></span>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos"></label>
+        <select id="categoryFilter" aria-label="Filtrar por categoría">
+          <option value="Todos">Todas las categorías</option>
+        </select>
+        <select id="sortFilter" aria-label="Ordenar productos">
+          <option value="featured">Orden recomendado</option>
+          <option value="price-low">Precio: menor a mayor</option>
+          <option value="price-high">Precio: mayor a menor</option>
+          <option value="name">Nombre: A-Z</option>
+        </select>
+      </div>
+
+      <div class="category-pills" id="categoryPills"></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No encontramos productos con esa búsqueda.</div>
+    </section>
+
+    <section class="contact-banner" id="contacto">
+      <div><p class="eyebrow">¿BUSCAS ALGO EN PARTICULAR?</p><h2>Estamos para ayudarte.</h2><p>Escríbenos y consulta por disponibilidad, detalles, precio o entrega.</p></div>
+      <a class="primary-btn" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Hablar por WhatsApp <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span id="footerStoreName">MERCADO UNO</span></a><span>© <span id="year"></span> · Catálogo digital</span></footer>
+  <a class="floating-wa" id="floatingWhatsApp" href="#" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">☏</a>
+
+  <script src="js/productos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
