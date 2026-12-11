@@ -10,7 +10,7 @@ const PRODUCTS = [
     category: "Ropa",
     price: 80,
     description: "Vestido Jumpsuite talla 10, Consulta características y disponibilidad.",
-    image: "images/jumpsuite.jpg",
+    image: "jumpsuite.jpg",
     status: "Disponible"
   },
   {
@@ -19,7 +19,7 @@ const PRODUCTS = [
     category: "Muebles",
     price: 300.00,
     description: "Cama con respaldo de doble cama, cama secundaria a un costado. Consulte medidas, y disponibilidad.",
-    image: "images/camarespaldo.jpg",
+    image: "camarespaldo.jpg",
     status: "Disponible"
   },
   {
@@ -28,7 +28,7 @@ const PRODUCTS = [
     category: "Hogar y mobiliario",
     price: 100.00,
     description: "Mobiliario para hogar u oficina. Consulta detalles.",
-    image: "images/mesadenoche.jpg",
+    image: "mesadenoche.jpg",
     status: "Disponible"
   },
   {
@@ -37,7 +37,7 @@ const PRODUCTS = [
     category: "Hogar y mobiliario",
     price: 300.00,
     description: "Gabetero con librera. Consulte detalles .",
-    image: "images/librera.png",
+    image: "librera.png",
     status: "Consultar disponibilidad"
   }
 ];
